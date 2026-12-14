@@ -46,7 +46,7 @@ For each puzzle, the solver follows a distinct process:
 This project is designed to be run as a self-contained Kaggle Notebook.
 
 1.  Navigate to the [ARC Prize 2025 competition](https://www.kaggle.com/competitions/arc-prize-2025) on Kaggle.
-2.  Upload the `Project-Abstraction.ipynb` notebook.
+2.  Upload the `project-abstraction.ipynb` notebook.
 3.  Commit and run the notebook, then submit the generated `submission.json` file.
 
 ---
